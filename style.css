@@ -1,0 +1,18 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+table{
+    padding: 2px;
+    background-color: #333;
+    text-align: center;
+}
+th{
+    padding: 10px;
+    background-color: aliceblue;
+}
+td{
+    padding: 5px;
+    background-color: whitesmoke;
+}
